@@ -1,0 +1,17 @@
+GOTA-CERO — RENDER + RENDER POSTGRESQL (TODO EN RENDER)
+
+CÓMO DESPLEGARLO TODO JUNTO EN RENDER (1 SOLO PASO)
+1. Descomprime este ZIP y sube los archivos a un repositorio de GitHub.
+2. En el panel de Render (https://dashboard.render.com), haz clic en "New +" -> "Blueprint".
+3. Selecciona tu repositorio de GitHub y pulsa "Apply".
+   - Render leerá `render.yaml` y creará automáticamente tanto la base de datos PostgreSQL (`gota-cero-db`) como el servicio web (`gota-cero`), conectándolos entre sí mediante `DATABASE_URL` sin que tengas que copiar ni pegar credenciales.
+4. Espera a que ambos servicios terminen de crearse y abre la URL pública del servicio web.
+
+NOTA SOBRE EL PLAN GRATUITO DE RENDER POSTGRES
+- En el plan gratuito de Render PostgreSQL, la base de datos tiene una vigencia de 30 días (después expira si no se actualiza a un plan de pago), ideal para entregas escolares, demos y pruebas sin salir de Render.
+- Mientras esté activa, los reportes y fotografías subidas se conservan aunque el servicio web se reinicie o se vuelva a desplegar.
+
+CUENTAS INICIALES (SE CREAN SOLAS AL ARRANCAR)
+- Estudiante: usuario `estudiante`, contraseña `agua123`
+- Administrador: usuario `admin`, contraseña `166ad`
+- Director: usuario `director`, contraseña `cbtis166dic`
